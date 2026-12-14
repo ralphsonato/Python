@@ -11,4 +11,3 @@ with open('PSTools.zip', 'wb') as arquivo:
     arquivo.write(resposta.content)
 ```
 
-Corrigi aqui dois problemas que o script original tinha: sem `timeout`, uma conexão travada deixa o script pendurado pra sempre; sem `raise_for_status()`, um erro HTTP (404, 500) passa batido e eu acabo salvando uma página de erro como se fosse o arquivo.
