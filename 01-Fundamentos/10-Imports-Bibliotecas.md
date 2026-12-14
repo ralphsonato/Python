@@ -30,7 +30,7 @@ print("Data e hora atual:", data_atual)
 ## Bibliotecas que uso mais
 
 1. **Data e hora**: `datetime`, `time`.
-2. **Matemática**: `math` — ex.: `math.sqrt(16)` → `4.0`
+2. **Matemática**: `math` ex.: `math.sqrt(16)` → `4.0`
 3. **Requisições web**: `requests`
 
 ```python
@@ -39,7 +39,7 @@ resposta = requests.get('https://example.com', timeout=5)
 print(resposta.text)
 ```
 
-4. **Manipulação de dados**: `pandas` — tratar e analisar datasets grandes.
-5. **Segurança ofensiva**: `scapy` — criação e manipulação de pacotes de rede; e o [pwntools](https://docs.pwntools.com/en/stable/), biblioteca voltada pra CTF e desenvolvimento de exploits.
+4. **Manipulação de dados**: `pandas` tratar e analisar datasets grandes.
+5. **Segurança ofensiva**: `scapy` criação e manipulação de pacotes de rede; e o [pwntools](https://docs.pwntools.com/en/stable/), biblioteca voltada pra CTF e desenvolvimento de exploits.
 
 Muita coisa já vem embutida na linguagem, mas bibliotecas de terceiros preciso instalar com o `pip` (o gerenciador de pacotes do Python). Pra instalar o `scapy`, por exemplo: `pip install scapy`.
