@@ -1,6 +1,6 @@
 # Loops
 
-Loops repetem um bloco de código várias vezes — úteis para tarefas repetitivas. Python tem dois tipos principais.
+Loops repetem um bloco de código várias vezes, úteis para tarefas repetitivas. Python tem dois tipos principais.
 
 ## 1. For
 
